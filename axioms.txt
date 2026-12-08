@@ -13,3 +13,6 @@
 'Salome.Boden.floor_leaks_under_encoding' depends on axioms: [propext]
 'Salome.Boden.floor_holds_iff_flagged' depends on axioms: [propext]
 'Salome.Boden.floor_needs_parity' depends on axioms: [propext]
+'Salome.Dritte.ordering_decides' depends on axioms: [propext]
+'Salome.Dritte.third_turns' depends on axioms: [propext, Quot.sound]
+'Salome.Dritte.no_third_races' depends on axioms: [propext, Quot.sound]

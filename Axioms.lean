@@ -14,3 +14,6 @@ import Salome
 #print axioms Salome.Boden.floor_leaks_under_encoding
 #print axioms Salome.Boden.floor_holds_iff_flagged
 #print axioms Salome.Boden.floor_needs_parity
+#print axioms Salome.Dritte.ordering_decides
+#print axioms Salome.Dritte.third_turns
+#print axioms Salome.Dritte.no_third_races
